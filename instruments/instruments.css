@@ -1,0 +1,13 @@
+.instrument main,.instrument-foot{max-width:1080px;margin:auto;padding:24px clamp(16px,5vw,60px)}.instrument-switch{display:flex;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--edge);margin-bottom:35px}.instrument-switch [aria-current]{color:var(--signal)}.instrument-skip{position:absolute;top:-100px}.instrument-skip:focus{top:0}.instrument .term,.instrument .pn,.instrument .station,.instrument details,.instrument .tw{border:1px solid var(--edge);background:var(--panel);border-radius:12px;padding:16px;margin:14px 0}.instrument .term{background:linear-gradient(115deg,#240c1460,transparent 40%),#070507;font-family:var(--mono)}.tout{height:280px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px 0}.bar,.tag,.mbw,.cat,.meta{color:var(--signal);font-family:var(--mono)}.tin,.chips,.mrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.tin input{flex:1;min-width:80px}.instrument button,.instrument input,.instrument select,.instrument textarea,.instrument .btn{color:var(--ink);background:var(--panel);border:1px solid var(--edge);padding:9px 12px;border-radius:7px;max-width:100%;min-height:42px}.instrument button:hover,.instrument .active{border-color:var(--signal)}.instrument input:focus{caret-color:var(--signal)}.instrument textarea{width:100%}.instrument table{border-collapse:collapse;max-width:100%}.instrument td,.instrument th{padding:5px;border-bottom:1px solid var(--edge);text-align:left}.instrument h2{margin-top:38px}.instrument .hide,.instrument [hidden]{display:none!important}
+.term.electric{border-top:5px solid transparent;background:linear-gradient(#070507,#070507) padding-box,url(../assets/field-current.svg) center/130% border-box;animation:current 18s ease-in-out infinite alternate}@keyframes current{to{background-position:center,right}}.instrument .tw{overflow-x:auto;max-width:100%;padding:8px;overscroll-behavior-x:contain}.instrument .tw table{width:100%}.instrument .tw th{overflow-wrap:anywhere}
+
+/* Match terminal text and its surface in the light reading palettes. */
+:root:is([data-theme="white"], [data-theme="silver"]) .instrument .term {
+  background-color: var(--panel);
+  background-image: none;
+  border-color: var(--edge);
+}
+:root:is([data-theme="white"], [data-theme="silver"]) .instrument pre {
+  background: var(--panel);
+  color: var(--ink);
+}
